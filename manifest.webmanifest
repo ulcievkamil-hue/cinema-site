@@ -1,0 +1,11 @@
+{
+  "name": "CINEMA",
+  "short_name": "CINEMA",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#e50914",
+  "lang": "ru",
+  "description": "Каталог фильмов, сериалов и документальных историй"
+}
